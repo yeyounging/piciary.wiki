@@ -4,6 +4,8 @@ Welcome to the piciary wiki!
 
 # 🖼️ Piciary
 
+
+
 *make your diary a calender*
 ![image](https://github.com/yeyounging/piciary/assets/133792082/136ce6b1-b6ba-40f8-8997-1fe1b40d0a29)
 
@@ -15,15 +17,15 @@ Social picture diary APP
 - A picture diary with just a few lines
 - Share your picture diaries with friends
 
-## ⚙️ Program Structure
+# ⚙️ Program Structure
 
 ![image](https://github.com/yeyounging/piciary/assets/133792082/a4c3c0f1-b3aa-4e4b-a389-6d3c102a49a6)
 
 
 
-## 💟 Technology Description
+# 💟 Technology Description
 
-# 1.Dreambooth
+## 1.Dreambooth
 
 we use *Dreambooth - trained the model with 3 characters.
 
@@ -38,11 +40,11 @@ you can download this model in here : https://huggingface.co/Jaym1207/character_
 
 reference: https://github.com/google/dreambooth
 
-# 2.ChatGPT api
+## 2.ChatGPT api
 
 we use ChatGPT3.5 turbo model to summarize diary in one line.
 
-##👩🏻‍💻 Contributer
+## 👩🏻‍💻 Contributer
 <h3> Team members </h3>
 
 | Profile | Name | Role | Project Repository |
