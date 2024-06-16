@@ -52,7 +52,7 @@ we use ChatGPT3.5 turbo model to summarize diary in one line.
 
 ## How to use
 
-1. download our model - Link
+1. download our model - [Link](https://huggingface.co/Jaym1207/character_model_v1/tree/main)
 2. Get your chatGPT api key and put your key in Flask code.
 3. Run the Flask code
 4. Run the Flutter code
