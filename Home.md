@@ -1,5 +1,5 @@
 Welcome to the piciary wiki!
-Here is a detailed explanation. 
+[Here](https://github.com/yeyounging/piciary/wiki/presentation) is a detailed explanation. 
 
 # 🖼️ Piciary
 
