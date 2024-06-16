@@ -1,4 +1,5 @@
 Welcome to the piciary wiki!
+Here is a detailed explanation. 
 
 # 🖼️ Piciary
 
